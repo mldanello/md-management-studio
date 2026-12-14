@@ -75,3 +75,7 @@ API/.vs
 API/publish
 publish
 .vs
+
+# Database backups and environment captures (infra/README.md): never commit
+*.bacpac
+mdms-capture-*
